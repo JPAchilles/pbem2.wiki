@@ -1,1 +1,1 @@
-Welcome to the pbem2 wiki! I don't know what you expected, it's just a website, but here's a page. So, yeah, thanks for checking us out, I guess?
+Welcome to the pbem2 wiki! I don't know what you expected, it's just a website, but here's a page. If you're looking for the game system wiki, that would be located [[INSERT HREF HERE]](here). So, yeah, thanks for checking us out, I guess?
